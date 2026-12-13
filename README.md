@@ -1,9 +1,7 @@
-# RMR Financial Analytics
+# RMR Financial Analytics — Version 2
 
-Static GitHub Pages dashboard starter. Open `index.html` locally or publish the repository using **Settings → Pages → Deploy from a branch → main / root**.
+Interactive ten-quarter dashboard built from the user-provided FactSet RMR income statement, balance sheet and cash flow workbooks. Open `index.html` locally or deploy the four website files to GitHub Pages.
 
-## Data scope
-This starter uses the September 2026 snapshot from the user-provided FactSet RMR income statement, balance sheet and cash flow workbooks. It does **not** yet include all historical rows. Figures in USD millions. Free cash flow = operating cash flow − capital expenditures excluding acquisitions. Forecast scenarios are illustrative only.
+Features: period selector, interactive SVG charts with hover values, income statement, balance sheet, cash flow, ratios and illustrative forecasting scenarios. All monetary values in USD millions. Cash flow signs are preserved from source.
 
-## Next steps
-Import and reconcile all quarters from the three workbooks, then add historical charts, period selection, and downloadable tables.
+**Data notes:** Periods are quarterly as labeled in the provided exports. Reported cash flow supplemental ending cash is not used as balance sheet cash. Forecasts are illustrative, not investment advice.
