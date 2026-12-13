@@ -1,7 +1,5 @@
-# RMR Financial Analytics — Version 2
+# RMR Financial Analytics Version 3
 
-Interactive ten-quarter dashboard built from the user-provided FactSet RMR income statement, balance sheet and cash flow workbooks. Open `index.html` locally or deploy the four website files to GitHub Pages.
+Includes interactive charts, searchable three-statement financial tables, QoQ and YoY changes, and illustrative revenue projections. Source: user-provided FactSet RMR workbooks.
 
-Features: period selector, interactive SVG charts with hover values, income statement, balance sheet, cash flow, ratios and illustrative forecasting scenarios. All monetary values in USD millions. Cash flow signs are preserved from source.
-
-**Data notes:** Periods are quarterly as labeled in the provided exports. Reported cash flow supplemental ending cash is not used as balance sheet cash. Forecasts are illustrative, not investment advice.
+Deploy all four files to the root of the GitHub Pages repository. No external libraries required. Growth percentages are omitted when prior values are nonpositive or unavailable. Values in USD millions except per-share lines; those lines retain source units. Forecasts are hypothetical, not guidance.
